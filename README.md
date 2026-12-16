@@ -163,8 +163,8 @@ frame on failure. A built-in panel = one file in `tickr/sources/` registered in
 - [x] **per-panel loading/failed state** — loading/stale/failed badge per panel (#5)
 - [x] **user widgets** — drop a `Source` in `~/.config/tickr/widgets/` and use it like a built-in (#7)
 - [x] **world oddities** — next rocket launch + live countdown, recent earthquakes, ISS overhead (#2)
+- [x] **resizable columns** — live `[`/`]` width nudge, autosaved (#3)
 - [ ] **usage consumption bars** — needs plan caps (#4)
-- [ ] **resizable columns** (#3)
 
 Cross-platform (macOS + Linux). Runs great in [kitty](https://sw.kovidgoyal.net/kitty/).
 
